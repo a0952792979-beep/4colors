@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>四色性格心理測驗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>四色性格心理測驗</h1>
+        <p>請為每道題目四個選項評分 1-4 分，同一題分數不可重複。</p>
+        <form id="quizForm">
+            <!-- 題目將由 JavaScript 動態生成 -->
+        </form>
+        <button type="button" onclick="calculateResult()">完成</button>
+        <div id="resultArea" style="display: none;">
+            <h2>測驗結果</h2>
+            <p id="scoreSummary"></p>
+            <p id="personalityType"></p>
+            <div id="traitList"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
